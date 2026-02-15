@@ -1,4 +1,4 @@
-provider "aws" {
+iprovider "aws" {
 
   region = "eu-west-1"
 
@@ -8,7 +8,7 @@ provider "aws" {
 
 resource "aws_s3_bucket" "gitops_bucket" {
 
-  bucket = "project18-gitops-bucket-sadqua"
+  bucket = "project18-gitops-bucket-sadqua1"
 
 }
 
