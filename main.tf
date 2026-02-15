@@ -1,4 +1,4 @@
-iprovider "aws" {
+provider "aws" {
 
   region = "eu-west-1"
 
